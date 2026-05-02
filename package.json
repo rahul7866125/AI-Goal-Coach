@@ -1,0 +1,12 @@
+{
+  "name": "ai-goal-coach",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI Goal Coach - refines vague aspirations into SMART goals with structured AI output, telemetry, and evals.",
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "eval": "npm run eval --prefix server"
+  }
+}
