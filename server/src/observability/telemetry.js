@@ -19,7 +19,7 @@ import path from "node:path";
  * @property {string} [error]
  */
 
-// Free-tier Gemini 1.5 Flash pricing (USD per 1M tokens) — used only as
+// Free-tier Gemini 2.5 Flash pricing (USD per 1M tokens) — used only as
 // an *estimate* so engineers can see relative cost in logs.
 const PRICE_PER_M = { prompt: 0.075, completion: 0.3 };
 
